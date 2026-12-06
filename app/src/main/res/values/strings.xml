@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SCRN</string>
+    <string name="widget_name">SCRN · экранное время</string>
+    <string name="widget_desc">Экранное время как биржевой график</string>
+</resources>
